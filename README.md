@@ -201,6 +201,7 @@ Game jams and sites with more AI-generated games. Some publish games from a sing
 - [Awesome AI Games](https://github.com/aviaryan/awesome-ai-games) - Classic-style games remade or built from scratch with AI, playable in the browser.
 - [Awesome Fable 5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) - Games, 3D worlds and web pages built with Claude Fable 5.2, each with a GIF preview and a link to play or watch.
 - [Awesome Vibe Coding](https://github.com/filipecalegario/awesome-vibe-coding) - References for vibe coding, collaborating with AI to write code.
+- [91AIgame](https://91aigame.com/) - Curated catalog of browser games made with AI models (Claude, GPT, Gemini, Codex).
 
 ## Contributing
 
